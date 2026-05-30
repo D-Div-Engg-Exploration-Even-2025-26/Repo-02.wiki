@@ -1,4 +1,4 @@
-### TORQUE CALCULATION
+## TORQUE CALCULATION
 ### Plastic Ball 
 Typical Plastic Ball Mass: m=0.005kg
 
@@ -34,7 +34,7 @@ Safety Factor = 2 T=0.03N.m =0.31kg−cm
 
 
 
-# MOTOR SIZING CALCULATIONS
+## MOTOR SIZING CALCULATIONS
 ### Given Data
 
 Total Board Size:  40×30 cm
